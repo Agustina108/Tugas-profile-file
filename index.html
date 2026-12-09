@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Foto dan Tombol</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 30px;
+    text-align: center;
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 25px;
+}
+
+table {
+    margin: 20px auto 0;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+td {
+    padding: 10px;
+    text-align: center;
+}
+
+img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+    border-radius: 8px;
+}
+
+button {
+    padding: 10px 25px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    background-color: #217dbb;
+}
+
+/* Tombol 1, 2, dan 3 */
+.button-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin: 10px auto 25px;
+}
+
+.button-container button {
+    width: 200px;
+}
+
+/* Foto kedua dan tombol 4, 5 */
+.photo-button {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 10px auto 25px;
+}
+
+.photo-button button {
+    width: 200px;
+}
+
+@media (max-width: 700px) {
+    body {
+        padding: 10px;
+    }
+
+    img {
+        width: 100px;
+        height: 100px;
+    }
+
+    td {
+        padding: 5px;
+    }
+
+    button {
+        padding: 8px 12px;
+        font-size: 12px;
+    }
+
+    .button-container {
+        gap: 10px;
+    }
+
+    .button-container button {
+        width: 100px;
+    }
+
+    .photo-button {
+        gap: 10px;
+    }
+
+    .photo-button button {
+        width: 100px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<h1>Profile Foto</h1>
+
+<!-- Foto pertama -->
+<table border="1">
+<tr>
+<td>
+<img src="https://cdn.imagetourls.com/uploads/tyImg/wOOtbRzS.jpg" alt="Foto 1">
+</td>
+<td>
+<img src="https://cdn.imagetourls.com/uploads/tyImg/oFZMRXHM.jpg" alt="Foto 2">
+</td>
+<td>
+<img src="https://cdn.imagetourls.com/uploads/tyImg/150gIAMGC.jpg" alt="Foto 3">
+</td>
+</tr>
+</table>
+
+<!-- Tombol tepat di bawah masing-masing foto -->
+<div class="button-container">
+<button type="button">Tombol 1</button>
+<button type="button">Tombol 2</button>
+<button type="button">Tombol 3</button>
+</div>
+
+<!-- Foto kedua -->
+<table border="1">
+<tr>
+<td>
+<img src="https://cdn.imagetourls.com/uploads/tyImg/1bxYVPjoz.jpg" alt="Foto 4">
+</td>
+<td>
+<img src="https://cdn.imagetourls.com/uploads/tyImg/iLeEeseQ.jpg" alt="Foto 5">
+</td>
+</tr>
+</table>
+
+<!-- Tombol di bawah masing-masing foto -->
+<div class="photo-button">
+<button type="button">Tombol 4</button>
+<button type="button">Tombol 5</button>
+</div>
+
+</body>
+</html>
